@@ -27,7 +27,7 @@ GET /alarm/
 Response:
 ```json
 {
-    'alarm': <mode>
+    'alarm': '<mode>'
 }
 ```
 
