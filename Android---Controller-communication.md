@@ -12,22 +12,6 @@ Where:
 * room is either `kitchen` or `corridor`
 * operation is either `on`, `off` or `toggle`
 
-### Get lights status message
-
-```
-getlights;<floor>
-```
-Where:
-* floor is the number of the floor (`1`)
-
-Response:
-```
-lights_status;<kitchen_state>;<corridor_state>
-```
-Where:
-* kitchen_state is either `on` or `off`
-* corridor_state is either `on` or `off`
-
 ### Set alarm mode
 ```
 alarm;<mode>
