@@ -37,8 +37,12 @@ Where:
 ## Controller -> Android
 
 ### Alarm triggered message
-```
-alarm_triggered;<floor>;<room>
+```javascript
+{
+    'status': 'alarm_triggered',
+    'floor': '<floor>',
+    'room': '<room>'
+}
 ```
 
 Where:
