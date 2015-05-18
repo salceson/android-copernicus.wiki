@@ -5,7 +5,15 @@
 ### Change lights message
 
 ```
-POST /lights/<floor>/<room>/<operation>/
+POST /lights/
+```
+Request body:
+```javascript
+{
+    'floor': '<floor>',
+    'room': '<room>',
+    'operation': '<operation>'
+}
 ```
 Where:
 * floor is the number of the floor (`1`)
@@ -14,9 +22,14 @@ Where:
 
 ### Set alarm mode
 ```
-POST /alarm/<mode>
+POST /alarm/
 ```
-
+Request body:
+```javascript
+{
+    'mode': '<mode>'
+}
+```
 Where:
 * mode is either `on` or `off`
 
