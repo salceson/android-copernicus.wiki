@@ -5,7 +5,7 @@
 ### Change lights message
 
 ```
-lights;<floor>;<room>;<operation>
+POST /lights/<floor>/<room>/<operation>/
 ```
 Where:
 * floor is the number of the floor (`1`)
@@ -14,7 +14,7 @@ Where:
 
 ### Set alarm mode
 ```
-alarm;<mode>
+POST /alarm/<mode>
 ```
 
 Where:
@@ -22,11 +22,13 @@ Where:
 
 ### Get alarm mode
 ```
-getalarm;
+GET /alarm/
 ```
 Response:
 ```
-alarm_status;<mode>
+{
+    'alarm': <mode>
+}
 ```
 
 Where:
