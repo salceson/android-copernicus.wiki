@@ -25,7 +25,7 @@ Where:
 GET /alarm/
 ```
 Response:
-```json
+```javascript
 {
     'alarm': '<mode>'
 }
