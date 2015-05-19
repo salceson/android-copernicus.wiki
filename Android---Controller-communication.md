@@ -10,9 +10,9 @@ POST /lights/
 Request body:
 ```javascript
 {
-    'floor': '<floor>',
-    'room': '<room>',
-    'operation': '<operation>'
+    "floor": "<floor>",
+    "room": "<room>",
+    "operation": "<operation>"
 }
 ```
 Where:
@@ -27,7 +27,7 @@ POST /alarm/
 Request body:
 ```javascript
 {
-    'mode': '<mode>'
+    "mode": "<mode>"
 }
 ```
 Where:
@@ -40,21 +40,35 @@ GET /alarm/
 Response:
 ```javascript
 {
-    'alarm': '<mode>'
+    "alarm": "<mode>"
 }
 ```
 
 Where:
 * mode is either `on` or `off`
 
+### Registering device
+```
+POST /device/
+```
+Response:
+```javascript
+{
+    "id": "<registration_id>"
+}
+```
+
+Where:
+* registration_id is the registration id from Google GCM API
+
 ## Controller -> Android
 
 ### Alarm triggered message
 ```javascript
 {
-    'status': 'alarm_triggered',
-    'floor': '<floor>',
-    'room': '<room>'
+    "status": "alarm_triggered",
+    "floor": "<floor>",
+    "room": "<room>"
 }
 ```
 
