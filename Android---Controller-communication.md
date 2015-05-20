@@ -16,8 +16,8 @@ Request body:
 }
 ```
 Where:
-* floor is the number of the floor (`1`)
-* room is either `kitchen` or `corridor`
+* floor is the number of the floor (`1` or `*`)
+* room is either `kitchen` or `corridor` or `*`
 * operation is either `on`, `off` or `toggle`
 
 ### Set alarm mode
