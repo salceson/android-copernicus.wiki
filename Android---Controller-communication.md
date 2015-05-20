@@ -51,7 +51,7 @@ Where:
 ```
 POST /device/
 ```
-Response:
+Request body:
 ```javascript
 {
     "id": "<registration_id>"
